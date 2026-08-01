@@ -1,0 +1,10 @@
+
+
+BASIC INSTRUCTIONS TO PLAY THIS GAME
+
+For playing this game you should enter PLAY 
+For viewing the highscore of game you should enter HIGHSCORE
+Use capital letter for the disk letter
+Small letters are invalid
+
+
